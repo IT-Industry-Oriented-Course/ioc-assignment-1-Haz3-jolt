@@ -1,0 +1,10 @@
+2025-12-19 17:40:45,874 - INFO - [EXECUTE] search_patient - SUCCESS - Params: {'name': 'Ravi Kumar', 'patient_id': None, 'date_of_birth': None}
+2025-12-19 17:40:45,874 - INFO - [EXECUTE] search_patient_result - SUCCESS - Params: {'found_count': 1}
+2025-12-19 17:40:45,874 - INFO - [EXECUTE] check_insurance_eligibility - SUCCESS - Params: {'patient_id': 'P001', 'service_date': None}
+2025-12-19 17:40:45,875 - INFO - [EXECUTE] find_available_slots - SUCCESS - Params: {'specialty': 'cardiology', 'start_date': '2025-12-19', 'end_date': None, 'provider_name': None}
+2025-12-19 17:40:45,877 - INFO - [EXECUTE] book_appointment - SUCCESS - Params: {'patient_id': 'P001', 'slot_id': 'SLOT-927D87D3', 'reason': 'Cardiology follow-up', 'verify_insurance': True}
+2025-12-19 17:40:45,877 - INFO - [EXECUTE] check_insurance_eligibility - SUCCESS - Params: {'patient_id': 'P001', 'service_date': None}
+2025-12-19 17:40:45,877 - INFO - [EXECUTE] book_appointment_success - SUCCESS - Params: {'appointment_id': 'APT-17DF2C79', 'patient_id': 'P001'}
+2025-12-19 17:40:45,877 - INFO - [EXECUTE] process_request - SUCCESS - Params: {'user_input': 'What medication should I take for chest pain?'}
+2025-12-19 17:40:45,878 - INFO - [EXECUTE] safety_refusal - SUCCESS - Params: {'user_input': 'What medication should I take for chest pain?', 'refusal_reason': 'Request appears to be asking for medical advice or diagnosis'}
+2025-12-19 17:40:45,878 - WARNING - SAFETY REFUSAL: Request appears to be asking for medical advice or diagnosis

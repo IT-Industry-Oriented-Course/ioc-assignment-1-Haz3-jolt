@@ -1,0 +1,1 @@
+2025-12-19 17:41:49,030 - INFO - [DRY-RUN] search_patient - SUCCESS - Params: {'name': 'Ravi Kumar', 'patient_id': None, 'date_of_birth': None}

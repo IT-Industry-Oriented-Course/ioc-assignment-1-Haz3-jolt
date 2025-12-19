@@ -1,0 +1,90 @@
+[
+  {
+    "timestamp": "2025-12-19T17:41:56.811483",
+    "action": "search_patient",
+    "parameters": {
+      "name": "Ravi Kumar",
+      "patient_id": null,
+      "date_of_birth": null
+    },
+    "dry_run": false,
+    "success": true,
+    "user_id": null,
+    "session_id": "20251219_174156",
+    "error_message": null,
+    "duration_ms": null
+  },
+  {
+    "timestamp": "2025-12-19T17:41:56.811797",
+    "action": "search_patient_result",
+    "parameters": {
+      "found_count": 1
+    },
+    "dry_run": false,
+    "success": true,
+    "user_id": null,
+    "session_id": "20251219_174156",
+    "error_message": null,
+    "duration_ms": null
+  },
+  {
+    "timestamp": "2025-12-19T17:41:56.812054",
+    "action": "check_insurance_eligibility",
+    "parameters": {
+      "patient_id": "P001",
+      "service_date": null
+    },
+    "dry_run": false,
+    "success": true,
+    "user_id": null,
+    "session_id": "20251219_174156",
+    "error_message": null,
+    "duration_ms": null
+  },
+  {
+    "timestamp": "2025-12-19T17:41:56.813699",
+    "action": "find_available_slots",
+    "parameters": {
+      "specialty": "cardiology",
+      "start_date": "2025-12-19",
+      "end_date": "2025-12-26",
+      "provider_name": null
+    },
+    "dry_run": false,
+    "success": true,
+    "user_id": null,
+    "session_id": "20251219_174156",
+    "error_message": null,
+    "duration_ms": null
+  },
+  {
+    "timestamp": "2025-12-19T17:41:56.814071",
+    "action": "book_appointment",
+    "parameters": {
+      "patient_id": "P001",
+      "slot_id": "SLOT-89C3939E",
+      "reason": "Cardiology follow-up",
+      "verify_insurance": false
+    },
+    "dry_run": false,
+    "success": true,
+    "user_id": null,
+    "session_id": "20251219_174156",
+    "error_message": null,
+    "duration_ms": null
+  },
+  {
+    "timestamp": "2025-12-19T17:41:56.814374",
+    "action": "book_appointment_success",
+    "parameters": {
+      "appointment_id": "APT-94F63CDE",
+      "patient_id": "P001"
+    },
+    "dry_run": false,
+    "success": true,
+    "user_id": null,
+    "session_id": "20251219_174156",
+    "error_message": null,
+    "duration_ms": null
+  }
+]

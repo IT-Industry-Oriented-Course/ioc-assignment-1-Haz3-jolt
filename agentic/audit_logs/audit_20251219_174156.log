@@ -1,0 +1,6 @@
+2025-12-19 17:41:56,811 - INFO - [EXECUTE] search_patient - SUCCESS - Params: {'name': 'Ravi Kumar', 'patient_id': None, 'date_of_birth': None}
+2025-12-19 17:41:56,811 - INFO - [EXECUTE] search_patient_result - SUCCESS - Params: {'found_count': 1}
+2025-12-19 17:41:56,813 - INFO - [EXECUTE] check_insurance_eligibility - SUCCESS - Params: {'patient_id': 'P001', 'service_date': None}
+2025-12-19 17:41:56,813 - INFO - [EXECUTE] find_available_slots - SUCCESS - Params: {'specialty': 'cardiology', 'start_date': '2025-12-19', 'end_date': '2025-12-26', 'provider_name': None}
+2025-12-19 17:41:56,814 - INFO - [EXECUTE] book_appointment - SUCCESS - Params: {'patient_id': 'P001', 'slot_id': 'SLOT-89C3939E', 'reason': 'Cardiology follow-up', 'verify_insurance': False}
+2025-12-19 17:41:56,814 - INFO - [EXECUTE] book_appointment_success - SUCCESS - Params: {'appointment_id': 'APT-94F63CDE', 'patient_id': 'P001'}

@@ -1,0 +1,17 @@
+[
+  {
+    "timestamp": "2025-12-19T17:41:49.030470",
+    "action": "search_patient",
+    "parameters": {
+      "name": "Ravi Kumar",
+      "patient_id": null,
+      "date_of_birth": null
+    },
+    "dry_run": true,
+    "success": true,
+    "user_id": null,
+    "session_id": "20251219_174149",
+    "error_message": null,
+    "duration_ms": null
+  }
+]

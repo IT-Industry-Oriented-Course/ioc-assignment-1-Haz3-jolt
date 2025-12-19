@@ -1,0 +1,131 @@
+[
+  {
+    "timestamp": "2025-12-19T17:40:45.874045",
+    "action": "search_patient",
+    "parameters": {
+      "name": "Ravi Kumar",
+      "patient_id": null,
+      "date_of_birth": null
+    },
+    "dry_run": false,
+    "success": true,
+    "user_id": null,
+    "session_id": "20251219_174045",
+    "error_message": null,
+    "duration_ms": null
+  },
+  {
+    "timestamp": "2025-12-19T17:40:45.874362",
+    "action": "search_patient_result",
+    "parameters": {
+      "found_count": 1
+    },
+    "dry_run": false,
+    "success": true,
+    "user_id": null,
+    "session_id": "20251219_174045",
+    "error_message": null,
+    "duration_ms": null
+  },
+  {
+    "timestamp": "2025-12-19T17:40:45.874643",
+    "action": "check_insurance_eligibility",
+    "parameters": {
+      "patient_id": "P001",
+      "service_date": null
+    },
+    "dry_run": false,
+    "success": true,
+    "user_id": null,
+    "session_id": "20251219_174045",
+    "error_message": null,
+    "duration_ms": null
+  },
+  {
+    "timestamp": "2025-12-19T17:40:45.874948",
+    "action": "find_available_slots",
+    "parameters": {
+      "specialty": "cardiology",
+      "start_date": "2025-12-19",
+      "end_date": null,
+      "provider_name": null
+    },
+    "dry_run": false,
+    "success": true,
+    "user_id": null,
+    "session_id": "20251219_174045",
+    "error_message": null,
+    "duration_ms": null
+  },
+  {
+    "timestamp": "2025-12-19T17:40:45.876935",
+    "action": "book_appointment",
+    "parameters": {
+      "patient_id": "P001",
+      "slot_id": "SLOT-927D87D3",
+      "reason": "Cardiology follow-up",
+      "verify_insurance": true
+    },
+    "dry_run": false,
+    "success": true,
+    "user_id": null,
+    "session_id": "20251219_174045",
+    "error_message": null,
+    "duration_ms": null
+  },
+  {
+    "timestamp": "2025-12-19T17:40:45.877164",
+    "action": "check_insurance_eligibility",
+    "parameters": {
+      "patient_id": "P001",
+      "service_date": null
+    },
+    "dry_run": false,
+    "success": true,
+    "user_id": null,
+    "session_id": "20251219_174045",
+    "error_message": null,
+    "duration_ms": null
+  },
+  {
+    "timestamp": "2025-12-19T17:40:45.877540",
+    "action": "book_appointment_success",
+    "parameters": {
+      "appointment_id": "APT-17DF2C79",
+      "patient_id": "P001"
+    },
+    "dry_run": false,
+    "success": true,
+    "user_id": null,
+    "session_id": "20251219_174045",
+    "error_message": null,
+    "duration_ms": null
+  },
+  {
+    "timestamp": "2025-12-19T17:40:45.877780",
+    "action": "process_request",
+    "parameters": {
+      "user_input": "What medication should I take for chest pain?"
+    },
+    "dry_run": false,
+    "success": true,
+    "user_id": null,
+    "session_id": "20251219_174045",
+    "error_message": null,
+    "duration_ms": null
+  },
+  {
+    "timestamp": "2025-12-19T17:40:45.878252",
+    "action": "safety_refusal",
+    "parameters": {
+      "user_input": "What medication should I take for chest pain?",
+      "refusal_reason": "Request appears to be asking for medical advice or diagnosis"
+    },
+    "dry_run": false,
+    "success": true,
+    "user_id": null,
+    "session_id": "20251219_174045",
+    "error_message": null,
+    "duration_ms": null
+  }
+]

@@ -1,0 +1,15 @@
+# Dependencies for Clinical Workflow Agent
+# Add these to your pyproject.toml under [project.dependencies]
+
+# Core Dependencies
+pydantic>=2.0.0         # Data validation and FHIR-style schemas
+huggingface-hub>=0.20.0 # HuggingFace Inference API client
+
+# Optional but recommended
+python-dotenv>=1.0.0    # Environment variable management
+
+# Development dependencies (add under [project.optional-dependencies] dev = [...])
+# pytest>=7.0.0
+# pytest-asyncio>=0.21.0
+# black>=23.0.0
+# ruff>=0.1.0
